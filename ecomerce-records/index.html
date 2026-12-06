@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Indumentaria streetwear. Diseños urbanos, stock limitado.">
+  <title>BLOCK — Streetwear</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#">BLOCK<span>.</span></a>
+  <nav><a href="#shop">TIENDA</a><a href="#about">NOSOTROS</a></nav>
+  <button class="cart-trigger" id="cart-open">BOLSA <span id="cart-count">0</span></button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><p class="eyebrow">DROP 001 — NUEVA TEMPORADA</p><h1>VESTÍ<br>LA CALLE<span>.</span></h1>
+      <p class="hero-sub">Prendas esenciales. Identidad propia. Sin reglas.</p><a class="button button-light" href="#shop">EXPLORAR DROP <span>↗</span></a>
+    </div><div class="hero-art"><div class="hero-stamp">BLOCK<br>STREET<br>UNIFORM</div><span class="hero-index">BUENOS AIRES / ARG</span></div>
+    <div class="hero-bottom"><span>DISEÑADO PARA MOVERSE</span><span>01 — 03</span></div>
+  </section>
+  <section class="ticker"><div>NO UNIFORME. TU IDENTIDAD. &nbsp; / &nbsp; NO UNIFORME. TU IDENTIDAD. &nbsp; / &nbsp; NO UNIFORME. TU IDENTIDAD.</div></section>
+  <section class="shop section" id="shop">
+    <div class="section-heading"><div><p class="eyebrow">SELECCIÓN ACTUAL</p><h2>ÚLTIMO DROP<span>.</span></h2></div><span class="muted" id="product-total">PRODUCTOS 00</span></div>
+    <div class="filters"><button class="filter active" data-filter="Todos">TODOS</button><button class="filter" data-filter="Remeras">REMERAS</button><button class="filter" data-filter="Buzos">BUZOS</button><button class="filter" data-filter="Accesorios">ACCESORIOS</button></div>
+    <div class="product-grid" id="product-grid"></div>
+  </section>
+  <section class="manifesto" id="about"><p class="eyebrow">NO SEGUIMOS TENDENCIAS</p><h2>CREAMOS<br>IDENTIDAD<span>.</span></h2><p>Streetwear independiente. Prendas pensadas para todos los días y hechas para destacar.</p></section>
+</main>
+<footer><a class="logo" href="#">BLOCK<span>.</span></a><span>BUENOS AIRES, ARGENTINA</span><span>© <span id="year"></span> — TODOS LOS DERECHOS RESERVADOS</span></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cart-drawer" aria-label="Carrito">
+  <div class="drawer-head"><h2>Tu bolsa</h2><button id="cart-close" aria-label="Cerrar">✕</button></div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="cart-footer"><div class="total-line"><span>SUBTOTAL</span><strong id="cart-total">$0</strong></div><p class="muted small">El costo de envío se calcula al coordinar la entrega.</p><button class="button button-dark full" id="checkout">CONTINUAR COMPRA ↗</button><p id="checkout-note" class="small muted"></p></div>
+</aside>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
